@@ -1,0 +1,14 @@
+<?php
+/**
+ * Mounts one cart quantity component in each ".lenys-cart-sync" element of the page
+ */
+?>
+<script type="text/x-magento-init">
+{
+    ".lenys-cart-sync": {
+        "Lenys_CatalogCartSync/js/mount": {
+            "component": "Lenys_CatalogCartSync/js/cart-qty"
+        }
+    }
+}
+</script>
