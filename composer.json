@@ -1,0 +1,21 @@
+{
+    "name": "lenys/module-catalog-cart-sync",
+    "description": "Magento 2 module Lenys CatalogCartSync",
+    "type": "magento2-module",
+    "license": "GPL-3.0",
+    "authors": [
+        {
+            "name": "Fernando Fernandes"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Lenys\\CatalogCartSync\\": ""
+        }
+    }
+}
