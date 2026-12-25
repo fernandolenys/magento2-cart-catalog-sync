@@ -1,13 +1,14 @@
 <?php
 /**
- * Mounts one cart quantity component in each ".lenys-cart-sync" element of the page
+ * Mounts one cart quantity component next to the "Add to Cart" form of each product of the list
  */
 ?>
 <script type="text/x-magento-init">
 {
-    ".lenys-cart-sync": {
+    ".products [data-role=tocart-form]": {
         "Lenys_CatalogCartSync/js/mount": {
-            "component": "Lenys_CatalogCartSync/js/cart-qty"
+            "component": "Lenys_CatalogCartSync/js/cart-qty",
+            "button": ".action.tocart"
         }
     }
 }

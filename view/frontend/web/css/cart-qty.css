@@ -1,0 +1,25 @@
+.lenys-cart-qty-controls {
+    display: flex;
+    margin-top: 5px;
+}
+
+.lenys-cart-qty-controls .lenys-qty-button {
+    flex: 0 0 32px;
+    height: 32px;
+    padding: 0;
+    line-height: 1;
+}
+
+.lenys-cart-qty-controls .lenys-qty-input {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 32px;
+    margin: 0 4px;
+    text-align: center;
+}
+
+.lenys-cart-qty-line .lenys-qty-label {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+}

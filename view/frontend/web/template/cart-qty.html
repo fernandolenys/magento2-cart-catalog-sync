@@ -1,1 +1,20 @@
-<span class="lenys-cart-qty" data-bind="text: 'ID ' + productId + ': ' + qty()"></span>
+<!-- ko foreach: {data: lines, as: 'line'} -->
+<div class="lenys-cart-qty-line">
+    <!-- ko if: $parent.lines().length > 1 && line.label -->
+    <span class="lenys-qty-label" data-bind="text: line.label"></span>
+    <!-- /ko -->
+    <div class="lenys-cart-qty-controls">
+        <button type="button"
+                class="lenys-qty-button"
+                data-bind="click: function () { $parent.decrease(line); }, disable: $parent.isUpdating, attr: {'aria-label': $t('Decrease quantity') + ' ' + line.label}">&minus;</button>
+        <input type="text"
+               inputmode="decimal"
+               autocomplete="off"
+               class="lenys-qty-input"
+               data-bind="value: line.inputQty, event: {change: function () { $parent.applyInput(line); }}, disable: $parent.isUpdating, attr: {'aria-label': $t('Quantity in cart') + ' ' + line.label}"/>
+        <button type="button"
+                class="lenys-qty-button"
+                data-bind="click: function () { $parent.increase(line); }, disable: $parent.isUpdating, attr: {'aria-label': $t('Increase quantity') + ' ' + line.label}">+</button>
+    </div>
+</div>
+<!-- /ko -->
